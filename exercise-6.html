@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+function square(num) {
+  return function(x) {
+    return x * x;
+  };
+}
+
+let squareIt = square(5);
+alert("The square of 5 = " + squareIt(5));
+</script>
+</body>
+</html>

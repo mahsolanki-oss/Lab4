@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input type="number" id="num" placeholder="Enter a number">
+<button onclick="show()">Show</button>
+
+<p id="output"></p>
+
+<script>
+function show() {
+  let value = document.getElementById("num").value;
+  document.getElementById("output").innerHTML =
+    "You entered: " + value;
+}
+</script>
+
+</body>
+</html>
